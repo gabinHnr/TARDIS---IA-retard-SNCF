@@ -10,3 +10,7 @@ Nous avons deliberement mis en float tout chiffre du document meme les valeurs q
 
 D'apres le sujet nous devions faire des feature engineering, apres avoir analyser l'ensemble des donnes nous avons conclus que vnous pouvions ajouter les deux gares sous le meme noms 'gares' pour permettre de connaitre la gare de depart et d'arrive dns la meme column, cela nous permettra d'assembler plus facilement pour la suite les gares.
 Au vu des datas dans le reste des columns,, pour le moment il ne nous semble pas necessaire de combiner d'avantage differentes informations.
+
+
+
+A la suite de l'etape 2 nous avons appliquer d'autres regles, toutes les Gares sont ecritent en majuscule et les gares vides ou  egale a 0 sont retire.
