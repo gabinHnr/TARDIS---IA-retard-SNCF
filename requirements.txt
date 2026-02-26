@@ -1,4 +1,4 @@
-pandas : Cette dépendance sert à lire et faire des dataframes
-matplotlib.pyplot : Celle-ci permet de faire des graphiques pour mettre en forme de données visuellement
-seaborn : Cette dépendance nous sert à faire des graphiques plus complexes des différentes données
-numpy : NumPy est une bibliothèque pour le langage de programmation Python, destinée à manipuler des matrices ou tableaux multidimensionnels ainsi que des fonctions mathématiques opérant sur ces tableaux
+pandas : Pandas est une bibliothèque permettant une manipulation et une analyse de données. Elle propose en particulier des structures de données et des opérations sur des dataframes. 
+matplotlib.pyplot : Elle est utilisée pour créer des graphiques et des diagrammes simple et de bonnes qualités. Elle permet de visualisé les données via des formes 2D, permettant de voir leurs relations.
+seaborn : Cette dépendance nous sert à faire des graphiques plus complexe comparé à ceux disponible par matplotlib. Les données peuvent donc être visualiser de différentes façons, souvant de manière plus efficaces
+numpy : NumPy est une bibliothèque destinée à manipuler des matrices ou tableaux multidimensionnels ainsi que des fonctions mathématiques opérant sur ces tableau
