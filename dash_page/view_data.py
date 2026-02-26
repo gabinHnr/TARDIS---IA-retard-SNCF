@@ -148,10 +148,9 @@ for nbr in labels:
     sizes.append(dfClean[nbr].sum())
 
 fig1, ax1 = plt.subplots()
-ax1.pie(sizes, labels=labels, autopct='%1.1f%%', startangle=90)
+ax1.pie(sizes, labels=labels, startangle=90)
 ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
 
-st.pyplot(fig1)
 
 
 ig, ax = plt.subplots()
@@ -169,7 +168,19 @@ bar_colors = [
 
 problems_df = pd.DataFrame(counts,moeyn)
 
-st.bar_chart(problems_df)
+
+
+
+
+fig1_col, fig2_col = st.columns(2)
+with fig1_col:
+    st.write("### Arrivée")
+    st.bar_chart(problems_df)
+with fig2_col:
+    st.write("### Répartition des catégories de tard")
+    st.pyplot(fig1)
+
+
 
 people = NombreLst
 y_pos = np.arange(len(people))
@@ -232,7 +243,7 @@ dataf = dataf.melt(
     value_name="Nombre d'occurrences",
 )
 
-st.bar_chart()
+st.bar_chart("Gare", )
 
 # plt.figure(figsize=(20, 8))
 # ax = sns.barplot(data=dataf, x="Gare", y="Nombre d'occurrences", hue="var")
