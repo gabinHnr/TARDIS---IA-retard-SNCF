@@ -105,25 +105,15 @@ probleme = {
     "gestion": {},
     "voyageurs": {},
 }
+
 for j in df.values:
     liste_des_gare = j[2]
-    for cause, index in zip(probleme.keys(), [21, 22, 23, 24, 25, 26]):
+    for cause, index in zip(probleme.keys(), [21, 22, 23, 24, 25]):  
         if liste_des_gare not in probleme[cause]:
             probleme[cause][liste_des_gare] = j[index]
         else:
             probleme[cause][liste_des_gare] += j[index]
-# df = pd.DataFrame(probleme)
-# df["Gares"] = list(probleme["externes"].keys())
 
-ax = df.plot.bar(stacked=True, figsize=(20, 8))
+problems_df = pd.DataFrame(probleme)
 
-
-df = pd.DataFrame(
-    {
-        "col1": df["Gares"].values,
-        "col2": df["Gares"].values,
-        "col3": df["Gares"].values
-    }
-)
-
-st.bar_chart(df, x="col1", y="col2", color="col3")
+st.bar_chart(problems_df)
