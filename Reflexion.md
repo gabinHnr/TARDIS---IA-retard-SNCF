@@ -40,7 +40,7 @@ Enfin, un dernier graphique reprensente les moyennes, comme les retards moyen de
 
 ### Graphiques de comparaisons et de corrélations
 
-Nous nous sommes ensuite penchés sur des comparaions et des corrélations pour comprendre les points qui pouvaient êter liées pour ameliorer l'efficacité des trajets, baisser les temps de retards et entrainer notre model efficacement.
+Nous nous sommes ensuite penchés sur des comparaions et des corrélations pour comprendre les points qui pouvaient êter liées pour ameliorer l'efficacité des trajets, baisser les temps de retards et entrainer notre modèle efficacement.
 
 Pour pouvoir faire une visualisation de comparaison, nous avons voulu faire deux graphiques qui compare le nombre de train par gare avec le nombre de train en retard pour la gare de départ et celle d'arrivée. 
 
@@ -48,7 +48,7 @@ Au départ, nous avions fait deux graphiques pour chaque étape, grâce à un .p
 
 Nous nous sommes ensuite dit que faire un seul graphique pour les gares de départ et un autre pour les gares d'arrivée serai beaucoup plus visuel et facile de compréhension. Nous avons donc utilisé un .barplot et .melt qui permet d'assembler deux colonnes pour avoir un graphique avec deux barres pour chaques gares, représentant l'ensemble des trains de cette gares et les trains en retard de cette gare.
 
-Cette comparaison nous est utile pour pouvoir, par la suite, utiliser les données plus facilement et les plus efficaces pour entraîner notre model. 
+Cette comparaison nous est utile pour pouvoir, par la suite, utiliser les données plus facilement et les plus efficaces pour entraîner notre modèle. 
 
 Nous avons enfin souhaiter visualiser les principales causes de retard des trains et déterminer si toutes les gares sont confrontées aux mêmes types de retards.
 
@@ -56,30 +56,30 @@ Ce graphique permet non seulement de voir le nombre de retards, mais aussi de le
 
 Par exemple, nous constatons que certaines gares sont plus sujet aux problèmes liés aux voyageurs que d’autres. Cela suggère que la gare X, par exemple, est plus fréquemment confrontée à un type de retard spécifique que la gare Y.
 
-# Tardis_Model
+# Tardis_modèle
 
 ## Fusion du dataframe
 
-Grâce à ces graphiques, nous avons pu savoir comment trier de manière efficaces nos données. La première étape pour faire notre model d'IA à donc été de recréer un nouveau fichier avec toutes les données mais cette fois ci de manière ordonnées.
+Grâce à ces graphiques, nous avons pu savoir comment trier de manière efficaces nos données. La première étape pour faire notre modèle d'IA à donc été de recréer un nouveau fichier avec toutes les données mais cette fois ci de manière ordonnées.
 On a donc tous les données qui sont groupées de cette manioère : ["Gares", "Gare de départ", "Gare d'arrivée", "Service", "Date"]
 Toutes les infos liées à tout ceci sont soit additionées, soit on récupère leur moyenne etc.
 
-## Création du model 
+## Création du modèle 
 
-Après avoir enfin un dataframe concluant, il nous est enfin temps de s'occuper du model d'IA qui va utiliser ces données.
+Après avoir enfin un dataframe concluant, il nous est enfin temps de s'occuper du modèle d'IA qui va utiliser ces données.
 
 ### Variables : 
 
-Pour bien commencer, il nous a fallu s'occuper d'initialiser toute les variables qui nous seront nécessaire pour la suite du model. On a par exemple X qui prend comme valeur toutes les colonnes du fichier.
+Pour bien commencer, il nous a fallu s'occuper d'initialiser toute les variables qui nous seront nécessaire pour la suite du modèle. On a par exemple X qui prend comme valeur toutes les colonnes du fichier.
 Ou encore y qui prend comme valeur l'élément que nous voulons prédire.
 
-### Initialisation du model
+### Initialisation du modèle
 
-En utilisant nos variables X et y, nous allons initialiser et entrainer  le model. Nous allons d'ailleurs utiliser un model de type LinearRegression.
+En utilisant nos variables X et y, nous allons initialiser et entrainer  le modèle. Nous allons d'ailleurs utiliser un modèle de type LinearRegression.
 
-### Amélioration du model
+### Amélioration du modèle
 
-Enfin, pour améliorer le model, nous allons utiliser les différentes données récupérer grâce à l'entrainement que nous lui avons fait faire. Grâce à tous ceci, nous pouvons récupérer les erreurs de calibrages, les différences de résultat entre ce qu'on voudrait et ce que le model réussi à avoir. Cela nous permet de calibrer le model et de régler les données pour en enlever si certaines font complétement vriller l'IA.
+Enfin, pour améliorer le modèle, nous allons utiliser les différentes données récupérer grâce à l'entrainement que nous lui avons fait faire. Grâce à tous ceci, nous pouvons récupérer les erreurs de calibrages, les différences de résultat entre ce qu'on voudrait et ce que le modèle réussi à avoir. Cela nous permet de calibrer le modèle et de régler les données pour en enlever si certaines font complétement vriller l'IA.
 
 # Tardis_Dashboard
 
