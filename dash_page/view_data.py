@@ -25,16 +25,16 @@ for j in df.values:
 dataf = pd.DataFrame(
     {
         "Gare": listeGareD.keys(),
-        "Valeur1": listeGareD.values(),
-        "Valeur2": listeGareD2.values(),
+        "Train en retard": listeGareD.values(),
+        "Train prévu": listeGareD2.values(),
     }
 )
 
 graph1_data = dataf.melt(
     id_vars="Gare",
-    value_vars=["Valeur1", "Valeur2"],
-    var_name="var",
-    value_name="Valeur",
+    value_vars=["Train en retard", "Train prévu"],
+    var_name="Légende",
+    value_name="Nombre de trajet prévu",
 )
 # graph2
 
@@ -53,24 +53,24 @@ for j in df.values:
 dataf = pd.DataFrame(
     {
         "Gare": listeGareA.keys(),
-        "Valeur1": listeGareA.values(),
-        "Valeur2": listeGareA2.values(),
+        "Train en retard": listeGareA.values(),
+        "Train prévu": listeGareA2.values(),
     }
 )
 
 graph2_data = dataf.melt(
     id_vars="Gare",
-    value_vars=["Valeur1", "Valeur2"],
-    var_name="var",
-    value_name="Valeur",
+    value_vars=["Train en retard", "Train prévu"],
+    var_name="Légende",
+    value_name="Nombre de trajet prévu",
 )
 
 # graph3
 graph1 = px.bar(
     graph1_data,
     x="Gare",
-    y="Valeur",
-    color="var",
+    y="Nombre de trajet prévu",
+    color="Légende",
     barmode="group"
 )
 
@@ -78,8 +78,8 @@ graph1 = px.bar(
 graph2 = px.bar(
     graph2_data,
     x="Gare",
-    y="Valeur",
-    color="var",
+    y="Nombre de trajet prévu",
+    color="Légende",
     barmode="group"
 )
 
