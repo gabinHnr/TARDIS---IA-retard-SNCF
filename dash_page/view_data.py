@@ -116,7 +116,7 @@ for j in df.values:
 
 problems_df = pd.DataFrame(probleme)
 
-st.bar_chart(problems_df)
+st.bar_chart(problems_df, height=420)
 
 
 
@@ -171,23 +171,26 @@ problems_df = pd.DataFrame(counts,moeyn)
 
 
 
-
-fig1_col, fig2_col = st.columns(2)
-with fig1_col:
-    st.write("### Arrivée")
-    st.bar_chart(problems_df)
-with fig2_col:
-    st.write("### Répartition des catégories de tard")
-    st.pyplot(fig1)
-
-
-
 people = NombreLst
 y_pos = np.arange(len(people))
 values = dfClean[people].sum().reset_index()
 values.columns = ["people", "total"]
 
 fig = px.bar(values, x="total", y="people", orientation='h')
+
+
+
+fig1_col, fig2_col = st.columns(2)
+with fig1_col:
+    st.write("### Arrivée")
+    
+
+    st.bar_chart(problems_df)
+
+    
+with fig2_col:
+    st.write("### Répartition des catégories de tard")
+    st.pyplot(fig1)
 
 st.write(fig)
 
