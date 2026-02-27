@@ -1,0 +1,10 @@
+[theme]
+base="light"
+
+[client]
+showErrorDetails = "none"
+showErrorLinks = "false"
+
+
+[runner]
+fastReruns = true

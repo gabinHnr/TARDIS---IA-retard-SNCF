@@ -8,7 +8,7 @@ import plotly.express as px
 # Mise en page du site
 # ==================================================================
 st.logo("logo.png" , size="large")
-
+st.set_page_config(layout="wide")
 
 projet = st.Page(
     page='dash_page/projet.py',
