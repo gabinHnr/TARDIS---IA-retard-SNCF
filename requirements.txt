@@ -1,4 +1,8 @@
-pandas : Pandas est une bibliothèque permettant une manipulation et une analyse de données. Elle propose en particulier des structures de données et des opérations sur des dataframes. 
-matplotlib.pyplot : Elle est utilisée pour créer des graphiques et des diagrammes simple et de bonnes qualités. Elle permet de visualisé les données via des formes 2D, permettant de voir leurs relations.
-seaborn : Cette dépendance nous sert à faire des graphiques plus complexe comparé à ceux disponible par matplotlib. Les données peuvent donc être visualiser de différentes façons, souvant de manière plus efficaces
-numpy : NumPy est une bibliothèque destinée à manipuler des matrices ou tableaux multidimensionnels ainsi que des fonctions mathématiques opérant sur ces tableau
+pandas : "Pandas est une bibliothèque permettant une manipulation et une analyse de données. Elle propose en particulier des structures de données et des opérations sur des dataframes. "
+matplotlib.pyplot : "Elle est utilisée pour créer des graphiques et des diagrammes simple et de bonnes qualités. Elle permet de visualisé les données via des formes 2D, permettant de voir leurs relations."
+seaborn : "Cette dépendance nous sert à faire des graphiques plus complexe comparé à ceux disponible par matplotlib. Les données peuvent donc être visualiser de différentes façons, souvant de manière plus efficaces"
+numpy : "NumPy est une bibliothèque destinée à manipuler des matrices ou tableaux multidimensionnels ainsi que des fonctions mathématiques opérant sur ces tableau"
+streamlit : "Streamlit est un bibliothèque pour le développement d applications web et la visualisation de données"
+plotly : "C'est une bibliothèque pour créer des visualisations de données interactives. Elle permet de représenter graphiquement des données de manière claire et dynamique"
+sklearn : "C'est l'une des bibliothèques de machine learning les plus utilisées. Elle nous permet de créer un modèle d'IA est de l'entrainer à l'aider d'outils intégrer"
+joblib : "Joblib est une bibliothèque externe qui sert à simplifier les tâches répétitives comme l'exécution de fonctions avec des paramètres d'entrée différents ou le travail avec de grandes quantités de données."
