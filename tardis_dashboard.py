@@ -6,17 +6,24 @@ import streamlit as st
 st.logo("logo.png", size="large")
 st.set_page_config(layout="wide")
 
-projet = st.Page(
-    page="dash_page/projet.py",
-    title="Le Projet",
+Prevision = st.Page(
+    page='dash_page/Prevision.py',
+    title="Prévision",
+    
+)
+
+Main = st.Page(
+    page='dash_page/Main.py',
+    title="Hub",
     default=True,
 )
+
 
 data_view = st.Page(
     page="dash_page/view_data.py",
     title="Exploration des données",
 )
-pg = st.navigation(pages=[projet, data_view])
+pg = st.navigation(pages=[Main, Prevision, data_view])
 pg.run()
 
 
