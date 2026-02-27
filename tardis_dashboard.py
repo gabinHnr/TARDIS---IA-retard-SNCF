@@ -10,12 +10,18 @@ import plotly.express as px
 st.logo("logo.png" , size="large")
 
 
-projet = st.Page(
-    page='dash_page/projet.py',
-    title="Le Projet",
-    default=True,
-
+Prevision = st.Page(
+    page='dash_page/Prevision.py',
+    title="Prévision",
+    
 )
+
+Main = st.Page(
+    page='dash_page/Main.py',
+    title="Hub",
+    default=True,
+)
+
 
 data_view = st.Page(
     page='dash_page/view_data.py',
@@ -23,7 +29,7 @@ data_view = st.Page(
     
 
 )
-pg = st.navigation(pages=[projet, data_view])
+pg = st.navigation(pages=[Main, Prevision, data_view])
 pg.run()
 
 
