@@ -246,11 +246,4 @@ dataf = dataf.melt(
     value_name="Nombre d'occurrences",
 )
 
-st.bar_chart("Gare", )
-
-# plt.figure(figsize=(20, 8))
-# ax = sns.barplot(data=dataf, x="Gare", y="Nombre d'occurrences", hue="var")
-# # print(dataf["Valeur"])
-# ax.bar_label(ax.containers[0], rotation=70)
-# plt.xticks(rotation=90)
-# plt.show()
+st.bar_chart("Gare")
