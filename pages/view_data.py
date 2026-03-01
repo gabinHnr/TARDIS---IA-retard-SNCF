@@ -6,6 +6,7 @@ import streamlit as st
 import plotly.express as px
 from tardis_dashboard import *
 
+
 df = pd.read_csv("cleaned_dataset.csv", delimiter=";")
 
 
@@ -30,7 +31,7 @@ dataf = pd.DataFrame(
 )
 
 graph1_data = dataf.melt(
-    id_vars="Gare",
+    id_vars="Gare", 
     value_vars=["Train en retard", "Train prévu"],
     var_name="Légende",
     value_name="Nombre de trajet prévu",
@@ -178,6 +179,14 @@ with fig2_col:
 st.write(fig)
 
 
+
+
+#=============================================================================================#
+#                                        graph qui lag en bas
+#=============================================================================================#
+
+
+# partie calcul pour les interdits etc, tout le big calcul au dessus
 ListGare = []
 GareToScore = {}
 
@@ -220,6 +229,9 @@ for i, gare in enumerate(ListGare):
     score = 0
 
 
+
+#partie affichage 
+
 dataf = pd.DataFrame({"Gare": GareToScore.keys(), "Gares": GareToScore.values()})
 
 dataf = dataf.melt(
@@ -229,4 +241,11 @@ dataf = dataf.melt(
     value_name="Nombre d'occurrences",
 )
 
-st.bar_chart("Gare")
+# st.bar_chart("Gare")
+
+# st.bar_chart(dataf.set_index("Gare")["Nombre d'occurrences"])
+
+
+Mydf = dataf.groupby("Gare")["Nombre d'occurrences"].sum().reset_index()
+graphbugge = px.bar(Mydf, x="Nombre d'occurrences", y="Gare")
+st.plotly_chart(graphbugge, width="stretch")
