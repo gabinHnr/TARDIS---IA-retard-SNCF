@@ -167,13 +167,12 @@ fig = px.bar(values, x="total", y="people", orientation="h")
 
 fig1_col, fig2_col = st.columns(2)
 with fig1_col:
-    st.write("### Arrivée")
 
     st.bar_chart(problems_df)
 
 
 with fig2_col:
-    st.write("### Répartition des catégories de tard")
+    st.write("### Répartition des catégories de retard")
     st.pyplot(fig1)
 
 st.write(fig)
@@ -248,4 +247,6 @@ dataf = dataf.melt(
 
 Mydf = dataf.groupby("Gare")["Nombre d'occurrences"].sum().reset_index()
 graphbugge = px.bar(Mydf, x="Nombre d'occurrences", y="Gare")
+
+st.write("### Nombre d'occurrences par gares")
 st.plotly_chart(graphbugge, width="stretch")
