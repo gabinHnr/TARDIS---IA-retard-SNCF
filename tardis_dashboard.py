@@ -7,20 +7,19 @@ st.logo("logo.png", size="large")
 st.set_page_config(layout="wide")
 
 Prevision = st.Page(
-    page='dash_page/Prevision.py',
+    page="pages/Prevision.py",
     title="Prévision",
-    
 )
 
 Main = st.Page(
-    page='dash_page/Main.py',
+    page="Main.py",
     title="Hub",
     default=True,
 )
 
 
 data_view = st.Page(
-    page="dash_page/view_data.py",
+    page="pages/view_data.py",
     title="Exploration des données",
 )
 pg = st.navigation(pages=[Main, Prevision, data_view])
