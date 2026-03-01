@@ -6,7 +6,6 @@ import streamlit as st
 import plotly.express as px
 from tardis_dashboard import *
 
-
 df = pd.read_csv("cleaned_dataset.csv", delimiter=";")
 
 
@@ -67,23 +66,13 @@ graph2_data = dataf.melt(
 
 # graph3
 graph1 = px.bar(
-    graph1_data,
-    x="Gare",
-    y="Nombre de trajet prévu",
-    color="Légende",
-    barmode="group"
+    graph1_data, x="Gare", y="Nombre de trajet prévu", color="Légende", barmode="group"
 )
 
 
 graph2 = px.bar(
-    graph2_data,
-    x="Gare",
-    y="Nombre de trajet prévu",
-    color="Légende",
-    barmode="group"
+    graph2_data, x="Gare", y="Nombre de trajet prévu", color="Légende", barmode="group"
 )
-
-
 
 
 graph1_col, graph2_col = st.columns(2)
@@ -108,7 +97,7 @@ probleme = {
 
 for j in df.values:
     liste_des_gare = j[2]
-    for cause, index in zip(probleme.keys(), [21, 22, 23, 24, 25]):  
+    for cause, index in zip(probleme.keys(), [21, 22, 23, 24, 25]):
         if liste_des_gare not in probleme[cause]:
             probleme[cause][liste_des_gare] = j[index]
         else:
@@ -117,7 +106,6 @@ for j in df.values:
 problems_df = pd.DataFrame(probleme)
 
 st.bar_chart(problems_df, height=420)
-
 
 
 NombreLst = []
@@ -149,8 +137,7 @@ for nbr in labels:
 
 fig1, ax1 = plt.subplots()
 ax1.pie(sizes, labels=labels, startangle=90)
-ax1.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle.
-
+ax1.axis("equal")  # Equal aspect ratio ensures that pie is drawn as a circle.
 
 
 ig, ax = plt.subplots()
@@ -166,9 +153,7 @@ bar_colors = [
     "tab:green",
 ]
 
-problems_df = pd.DataFrame(counts,moeyn)
-
-
+problems_df = pd.DataFrame(counts, moeyn)
 
 
 people = NombreLst
@@ -176,18 +161,16 @@ y_pos = np.arange(len(people))
 values = dfClean[people].sum().reset_index()
 values.columns = ["people", "total"]
 
-fig = px.bar(values, x="total", y="people", orientation='h')
-
+fig = px.bar(values, x="total", y="people", orientation="h")
 
 
 fig1_col, fig2_col = st.columns(2)
 with fig1_col:
     st.write("### Arrivée")
-    
 
     st.bar_chart(problems_df)
 
-    
+
 with fig2_col:
     st.write("### Répartition des catégories de tard")
     st.pyplot(fig1)
