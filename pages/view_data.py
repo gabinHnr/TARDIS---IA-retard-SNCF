@@ -31,7 +31,7 @@ dataf = pd.DataFrame(
 )
 
 graph1_data = dataf.melt(
-    id_vars="Gare", 
+    id_vars="Gare",
     value_vars=["Train en retard", "Train prévu"],
     var_name="Légende",
     value_name="Nombre de trajet prévu",
@@ -156,18 +156,16 @@ bar_colors = [
 
 problems_df = pd.DataFrame(counts, moeyn)
 
-
+st.write("### Durée en moyenne")
 people = NombreLst
 y_pos = np.arange(len(people))
 values = dfClean[people].sum().reset_index()
-values.columns = ["people", "total"]
-
-fig = px.bar(values, x="total", y="people", orientation="h")
+values.columns = ["Données chiffres", "total"]
+fig = px.bar(values, x="total", y="Données chiffres", orientation="h")
 
 
 fig1_col, fig2_col = st.columns(2)
 with fig1_col:
-
     st.bar_chart(problems_df)
 
 
@@ -178,12 +176,12 @@ with fig2_col:
 st.write(fig)
 
 
+st.write("### Données quantifiables en nombre")
 
 
-#=============================================================================================#
+# =============================================================================================#
 #                                        graph qui lag en bas
-#=============================================================================================#
-
+# =============================================================================================#
 
 # partie calcul pour les interdits etc, tout le big calcul au dessus
 ListGare = []
@@ -228,8 +226,7 @@ for i, gare in enumerate(ListGare):
     score = 0
 
 
-
-#partie affichage 
+# partie affichage
 
 dataf = pd.DataFrame({"Gare": GareToScore.keys(), "Gares": GareToScore.values()})
 
